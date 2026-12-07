@@ -5600,7 +5600,7 @@ cursor: pointer;
     </h2>
 
     <p class="text-sm sm:text-base text-[#F7E5A9] font-bold leading-relaxed mb-4">
-      حلّ التلميحات الثلاثة، واجمع الشفرة السرية لفتح صندوق قلعة السليف    </p>
+      حلّ التلميحات الثلاثة، واجمع الشفرة السرية لفتح كنز قلعة السليف    </p>
 
     <!-- قسم التلميحات -->
 <div class="sulaif-clues-panel max-w-xl mx-auto w-full mb-3 text-right" dir="rtl">
@@ -7413,7 +7413,7 @@ function checkPuzzleCompletion() {
   const feedback = document.getElementById("feedback");
 
   if (feedback) {
-    feedback.textContent = "✅ رائع، اكتملت قطع البازل بنجاح";
+    feedback.textContent = " رائع، اكتملت قطع البازل بنجاح";
   }
 
   playTone(true);
@@ -9326,7 +9326,7 @@ playTone(false);
         });
         if (wordItem) wordItem.classList.add("found");
 
-        feedback.textContent = `أحسنت , اكتشفت كلمة «${matchedWord}» `;
+        feedback.textContent = `أحسنت , اكتشفت كلمة ${matchedWord} `;
 playTone(true);
         selectedLetters = [];
 
@@ -10563,7 +10563,7 @@ function startMazeDrawing() {
 
     if (feedback) {
       feedback.textContent =
-        "رائع! وصلت إلى مفتاح حصن بيت المراح ";
+        "رائع، وصلت إلى مفتاح حصن بيت المراح ";
     }
 
     setTimeout(() => {
