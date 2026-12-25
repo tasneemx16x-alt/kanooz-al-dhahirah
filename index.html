@@ -13060,6 +13060,8 @@ function restartJourney() {
   points = 0;
   discovered = {};
   scoredAchievements = new Set();
+attemptedLandmarks = new Set();
+canScoreCurrentLandmark = false;
   currentLandmark = "ibri";
 
   // مسح بيانات الرحلة السابقة
@@ -13071,8 +13073,7 @@ localStorage.removeItem("kanooz_attemptedLandmarks");
   localStorage.removeItem("kanooz_used_models");
   localStorage.removeItem("kanooz_last_model");
 
-  updateProgress();
-  showScreen("map");
+ location.reload();
 }
 
 
